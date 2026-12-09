@@ -65,7 +65,7 @@
 
 ## 4. 실제 발송 메일
 
-![실제 발송된 데일리 시황 보고서](docs/sample_mail.png)
+![실제 발송된 데일리 시황 보고서](docs/sample_mail.jpg)
 
 *[그림 2] 실제 발송된 데일리 시황 보고서(2026.12.9). 붉게 표시한 "원/달러 0.00% 보합"은 Google Finance 캐시 정체 문제가 아닌 수식 오류로 파악했음. 이 메일을 계기로 같은 날 수정함(3장 '잘못 계산된 변동률' 참고)*
 
@@ -92,7 +92,7 @@ Financial-Research-Automation/
 ├── README.md
 ├── docs/
 │   ├── sheet_layout.png   # [그림 1] 데이터 시트 구성
-│   └── sample_mail.png    # [그림 2] 실제 발송 메일
+│   └── sample_mail.jpg    # [그림 2] 실제 발송 메일
 └── src/
     ├── Code.gs            # Apps Script 전체 코드
     └── appsscript.json    # 프로젝트 설정 (timeZone: Asia/Seoul)
